@@ -60,6 +60,9 @@ Asprak-Algoritma-Program/
 ├── Modul_11/
 │   └── Materi dan latihan Modul 11
 │
+├── Modul_12/
+│   └── Materi dan latihan Modul 12
+│
 ├── Modul_Praktikum/
 │   ├── Praktikum_01
 |   |    └── Tugas Pendahuluan, Tugas Terbimbing, dan Tugas Mandiri Modul Praktikum
@@ -74,6 +77,8 @@ Asprak-Algoritma-Program/
 |   ├── Praktikum_06
 |   |    └── Tugas Pendahuluan, Tugas Terbimbing, dan Tugas Mandiri Modul Praktikum
 |   ├── Praktikum_07
+|   |    └── Tugas Pendahuluan, Tugas Terbimbing, dan Tugas Mandiri Modul Praktikum
+|   ├── Praktikum_08
 |   |    └── Tugas Pendahuluan, Tugas Terbimbing, dan Tugas Mandiri Modul Praktikum
 │   └── Praktikum_Assessment
 |        └── Tugas Pendahuluan, Tugas Terbimbing, dan Tugas Mandiri Modul Praktikum
