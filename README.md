@@ -81,7 +81,7 @@ Asprak-Algoritma-Program/
 |   ├── Praktikum_08
 |   |    └── Tugas Pendahuluan, Tugas Terbimbing, dan Tugas Mandiri Modul Praktikum
 │   └── Praktikum_Assessment
-|        └── Tugas - Tugas Tambahan, Golang Permainan, Dan Lain-lain - nya
+|        └── Tugas-tugas Tambahan, Golang Permainan, Dan Lain-lain - nya
 │
 ├── ABOUT_PROJECT.md
 └── README.md
