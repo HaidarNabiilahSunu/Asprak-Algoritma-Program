@@ -305,6 +305,51 @@ Melalui Modul 11, mahasiswa mempelajari penggunaan struktur kontrol percabangan 
 
 ---
 
+### 📖 Modul 13 : Perulangan (*Repeat-Until*)
+
+Modul 13 membahas konsep perulangan (*Looping*) dalam Algoritma dan Pemrograman 1, dengan fokus pada penggunaan struktur kontrol `repeat-until` untuk menjalankan sekumpulan instruksi secara berulang hingga kondisi berhenti terpenuhi. Materi ini juga membahas penerapan konsep `repeat-until` dalam bahasa Go yang menggunakan struktur `for` dengan kondisi berhenti dan kata kunci `break`.
+
+#### Topik Utama :
+
+- **🔁 Paradigma Perulangan (*Looping*) :**
+  - Memahami konsep perulangan untuk menjalankan instruksi yang sama secara berulang.
+  - Memahami hubungan antara perulangan `while-loop` dan `repeat-until`.
+  - Membedakan kondisi perulangan dengan kondisi berhenti.
+  - Memahami hubungan komplemen antara kondisi perulangan dan kondisi berhenti menggunakan operator negasi (`NOT`).
+- **⚖️ Karakteristik Repeat-Until :**
+  - Menjalankan sekumpulan instruksi terlebih dahulu sebelum melakukan pemeriksaan kondisi berhenti.
+  - Memastikan aksi atau badan perulangan dijalankan minimal satu kali.
+  - Menghentikan perulangan apabila kondisi berhenti bernilai `true`.
+  - Memahami bahwa kondisi berhenti harus bernilai `false` selama perulangan masih berlangsung.
+- **🔄 Struktur Perulangan Repeat-Until :**
+  - Menggunakan notasi `repeat` dan `until` dalam pseudocode.
+  - Memahami perbedaan struktur `repeat-until` dengan `while-loop`.
+  - Menggunakan kondisi berhenti sebagai dasar untuk mengakhiri perulangan.
+- **💻 Implementasi Repeat-Until dalam Go :**
+  - Mengimplementasikan konsep `repeat-until` menggunakan struktur `for` dan kondisi Boolean.
+  - Menggunakan operator negasi (`!`) untuk mengevaluasi kondisi berhenti.
+  - Menggunakan variabel Boolean sebagai penanda berakhirnya perulangan.
+  - Menerapkan perulangan untuk melakukan validasi input, mencetak deret Fibonacci, dan memproses data secara berulang.
+
+#### 🎯 Contoh Soal & Pembahasan Modul 13 :
+
+1. **Mencetak Kata Berulang :** Membuat program yang menerima masukan berupa sebuah kata dan jumlah pengulangan yang diinginkan pengguna. Program akan mencetak kata tersebut secara berulang hingga jumlah cetakan mencapai jumlah yang ditentukan.
+2. **Validasi Bilangan Bulat Positif :** Membuat program yang terus meminta pengguna memasukkan bilangan hingga mendapatkan bilangan bulat positif. Program berhenti meminta masukan apabila nilai yang dimasukkan lebih besar dari nol.
+
+3. **Pengecekan Kelipatan Bilangan :** Menentukan apakah bilangan X merupakan kelipatan dari bilangan Y dengan melakukan pengurangan secara berulang hingga hasil pengurangan mencapai nol atau menjadi negatif. Hasil akhirnya berupa nilai Boolean (`true` atau `false`).
+
+#### 📂 Soal Latihan Modul 13 :
+
+1. **Menghitung Banyak Digit Bilangan :** Menghitung jumlah digit dari suatu bilangan bulat positif dan menampilkan hasilnya sebagai bilangan bulat yang menyatakan banyaknya digit.
+2. **Pembulatan ke Atas Bilangan Desimal :** Mendapatkan bilangan bulat optimal dari suatu bilangan desimal dengan melakukan penjumlahan sebesar 0,1 secara berulang hingga mencapai hasil pembulatan ke atas.
+3. **Pengumpulan Donasi :** Membuat program pengumpulan donasi yang terus menerima masukan jumlah sumbangan dari setiap donatur hingga total donasi mencapai atau melebihi target. Program menampilkan jumlah donasi setiap perulangan, total donasi yang terkumpul, serta jumlah donatur.
+
+#### 🎯 Kesimpulan :
+
+Melalui Modul 13, mahasiswa mempelajari penggunaan struktur kontrol perulangan `repeat-until` untuk menjalankan instruksi secara berulang hingga kondisi berhenti terpenuhi. Materi ini diterapkan dalam berbagai permasalahan, seperti mencetak kata berulang, melakukan validasi input, mengecek kelipatan bilangan, menghitung jumlah digit, melakukan pembulatan ke atas, serta mengelola pengumpulan donasi menggunakan bahasa pemrograman Go.
+
+---
+
 ## 🛠️ Cara Menjalankan Program Go
 
 Pastikan lingkungan pemrogranan Go telah terpasang pada komputer Anda [cite: 2, 8].
